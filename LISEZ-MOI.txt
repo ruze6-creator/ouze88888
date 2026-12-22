@@ -1,0 +1,16 @@
+# KARL STREAM — première version du site
+
+## Contenu
+- `index.html` : page d'accueil.
+- `styles.css` : design responsive noir, rouge et blanc.
+- `script.js` : recherche, filtres et menu mobile.
+- `assets/logo-karl-stream.svg` : logo vectoriel.
+- `assets/apercu_concept.png` : visuel de concept créé pour le projet (aperçu, non utilisé comme page web).
+
+## Tester le site
+1. Décompressez `KARL_STREAM_site.zip`.
+2. Ouvrez `index.html` dans un navigateur.
+3. Pour le publier, envoyez tous les fichiers en conservant la structure des dossiers vers un hébergeur statique (par exemple GitHub Pages, Netlify ou un hébergement web classique).
+
+## À savoir
+Cette version est un portail de liens : elle redirige vers les plateformes externes. Elle ne copie ni n'héberge leurs vidéos, chaînes TV, applications ou fichiers. Les liens fournis par le propriétaire du projet sont inclus comme destinations externes, mais leur disponibilité, leur sécurité et les droits sur leurs contenus doivent être vérifiés avant une mise en ligne publique. Ajoutez uniquement des flux et contenus que vous êtes autorisé à intégrer.

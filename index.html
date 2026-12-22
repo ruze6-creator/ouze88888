@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="KARL STREAM — votre portail pour retrouver films, séries, télévision, vidéos, applications, jeux et boutiques.">
+  <meta name="theme-color" content="#090c12">
+  <title>KARL STREAM — Tout au même endroit</title>
+  <link rel="icon" href="assets/logo-karl-stream.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#accueil" aria-label="KARL STREAM, accueil">
+      <span class="brand-play">▶</span><span>KARL <b>STREAM</b></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav id="mainNav" class="main-nav" aria-label="Navigation principale">
+      <a class="active" href="#accueil">Accueil</a>
+      <a href="#categories">Catégories</a>
+      <a href="#catalogues">Catalogues</a>
+      <a href="#services">Services</a>
+      <a href="#apropos">À propos</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-content">
+        <p class="eyebrow">LE PORTAIL DU DIVERTISSEMENT</p>
+        <h1>KARL <span>STREAM</span></h1>
+        <h2>Tout le divertissement<br>au même endroit.</h2>
+        <p class="hero-copy">Retrouvez rapidement des plateformes de films, séries, télévision, vidéos, applications, jeux et boutiques.</p>
+        <a class="primary-btn" href="#categories">Explorer maintenant <span>→</span></a>
+      </div>
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      <div class="hero-stamp"><span>KS</span><small>DISCOVER<br>MORE</small></div>
+    </section>
+
+    <section class="search-wrap" aria-label="Recherche">
+      <label class="search-box">
+        <span aria-hidden="true">⌕</span>
+        <input id="siteSearch" type="search" placeholder="Rechercher une catégorie ou une plateforme..." autocomplete="off">
+        <button id="clearSearch" type="button" aria-label="Effacer la recherche">×</button>
+      </label>
+      <p class="search-hint" id="searchHint">Recherchez parmi les plateformes référencées sur KARL STREAM.</p>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="section-heading">
+        <div><p class="eyebrow">NAVIGATION RAPIDE</p><h2>Explorer les catégories</h2></div>
+      </div>
+      <div class="category-grid">
+        <button class="category-card" data-filter="Films et séries"><span>🎬</span><strong>Films & séries</strong></button>
+        <button class="category-card" data-filter="Télévision"><span>📺</span><strong>TV en direct</strong></button>
+        <button class="category-card" data-filter="Animés"><span>🍥</span><strong>Animés</strong></button>
+        <button class="category-card" data-filter="Vidéos"><span>▶️</span><strong>Vidéos</strong></button>
+        <button class="category-card" data-filter="Applications"><span>📱</span><strong>Applications</strong></button>
+        <button class="category-card" data-filter="Jeux"><span>🎮</span><strong>Jeux</strong></button>
+        <button class="category-card" data-filter="Boutique"><span>🛍️</span><strong>Boutique</strong></button>
+        <button class="category-card" data-filter="Réseaux sociaux"><span>🌐</span><strong>Réseaux sociaux</strong></button>
+      </div>
+    </section>
+
+    <section class="section" id="catalogues">
+      <div class="section-heading">
+        <div><p class="eyebrow">VOTRE SÉLECTION</p><h2>Catalogues & plateformes</h2></div>
+        <button class="text-btn" id="showAll" type="button">Tout afficher ↗</button>
+      </div>
+      <div class="filter-row" role="group" aria-label="Filtrer les plateformes">
+        <button class="filter-chip selected" data-category="Tous">Tout</button>
+        <button class="filter-chip" data-category="Films et séries">Films & séries</button>
+        <button class="filter-chip" data-category="Télévision">Télévision</button>
+        <button class="filter-chip" data-category="Animés">Animés</button>
+        <button class="filter-chip" data-category="Vidéos">Vidéos</button>
+        <button class="filter-chip" data-category="Applications">Applications</button>
+        <button class="filter-chip" data-category="Autres">Autres</button>
+      </div>
+      <div class="service-grid" id="catalogGrid">
+        <article class="service-card" data-name="YouTube vidéos musique" data-category="Vidéos">
+          <div class="service-icon youtube">▶</div><div class="service-info"><h3>YouTube</h3><p>Vidéos, musique et créateurs</p><span class="tag">Vidéos</span></div>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir YouTube">↗</a>
+        </article>
+        <article class="service-card" data-name="Facebook réseaux sociaux vidéos" data-category="Réseaux sociaux">
+          <div class="service-icon facebook">f</div><div class="service-info"><h3>Facebook</h3><p>Pages, communautés et vidéos</p><span class="tag">Réseaux sociaux</span></div>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir Facebook">↗</a>
+        </article>
+        <article class="service-card" data-name="TV Garden télévision chaînes direct" data-category="Télévision">
+          <div class="service-icon tv">TV</div><div class="service-info"><h3>TV Garden</h3><p>Répertoire de chaînes TV</p><span class="tag">Télévision</span></div>
+          <a href="https://tvgarden.world/" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir TV Garden">↗</a>
+        </article>
+        <article class="service-card" data-name="TV Garden télévision chaînes direct" data-category="Télévision">
+          <div class="service-icon tv">TV</div><div class="service-info"><h3>TV Garden — alternative</h3><p>Autre adresse communiquée</p><span class="tag">Télévision</span></div>
+          <a href="https://tvgarden.co/" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir TV Garden alternative">↗</a>
+        </article>
+        <article class="service-card" data-name="Anime Sama animation japonaise" data-category="Animés">
+          <div class="service-icon anime">ア</div><div class="service-info"><h3>Anime-Sama</h3><p>Plateforme d'animation japonaise</p><span class="tag">Animés</span></div>
+          <a href="https://anime-sama.tv/" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir Anime-Sama">↗</a>
+        </article>
+        <article class="service-card" data-name="FRAnime anime animation" data-category="Animés">
+          <div class="service-icon franime">F</div><div class="service-info"><h3>FRAnime</h3><p>Répertoire d'animés</p><span class="tag">Animés</span></div>
+          <a href="https://franime.fr/" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir FRAnime">↗</a>
+        </article>
+        <article class="service-card" data-name="XalaFlix films séries streaming" data-category="Films et séries">
+          <div class="service-icon xala">X</div><div class="service-info"><h3>XalaFlix</h3><p>Site de films et séries</p><span class="tag">Films & séries</span></div>
+          <a href="https://xalaflix.fans/" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir XalaFlix">↗</a>
+        </article>
+        <article class="service-card" data-name="French Stream films séries" data-category="Films et séries">
+          <div class="service-icon french">FS</div><div class="service-info"><h3>French Stream</h3><p>Site de films et séries</p><span class="tag">Films & séries</span></div>
+          <a href="https://french-stream.net/" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir French Stream">↗</a>
+        </article>
+        <article class="service-card" data-name="Madroy iGames films séries" data-category="Films et séries">
+          <div class="service-icon madroy">M</div><div class="service-info"><h3>Madroy</h3><p>Catalogue référencé sur iGames</p><span class="tag">Films & séries</span></div>
+          <a href="https://igames.ink/madroy/" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir Madroy">↗</a>
+        </article>
+        <article class="service-card" data-name="LiteAPKS applications android logiciels" data-category="Applications">
+          <div class="service-icon android">A</div><div class="service-info"><h3>LiteAPKS</h3><p>Répertoire d'applications Android</p><span class="tag">Applications</span></div>
+          <a href="https://liteapks.com/" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir LiteAPKS">↗</a>
+        </article>
+        <article class="service-card" data-name="IDS technologie services" data-category="Autres">
+          <div class="service-icon ids">IDS</div><div class="service-info"><h3>IDS</h3><p>Site communiqué — à catégoriser</p><span class="tag">Autres</span></div>
+          <a href="https://ids12.pckarl42.workers.dev/" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir IDS">↗</a>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>Aucun résultat. Essayez un autre mot-clé.</p>
+    </section>
+
+    <section class="promo" id="services">
+      <div class="promo-icon">✦</div><div><p class="eyebrow">KARL STREAM</p><h2>Vos découvertes commencent ici.</h2><p>Un point de départ simple pour retrouver vos plateformes préférées.</p></div>
+      <a class="primary-btn" href="#catalogues">Découvrir les liens ↗</a>
+    </section>
+
+    <section class="section about" id="apropos">
+      <p class="eyebrow">À PROPOS</p><h2>Un portail, plusieurs univers.</h2>
+      <p>KARL STREAM est un répertoire indépendant qui facilite l'accès à des plateformes externes. Les liens ouvrent les sites d'origine dans un nouvel onglet. KARL STREAM n'héberge pas les vidéos, les applications ou les fichiers proposés par ces services.</p>
+      <p class="legal-note">Les sites externes sont indépendants de KARL STREAM. Leur contenu, leur disponibilité, leurs pratiques de sécurité et leurs droits de diffusion ne sont pas vérifiés ni garantis par ce portail. Vérifiez les autorisations et privilégiez les sources officielles.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#accueil"><span class="brand-play">▶</span><span>KARL <b>STREAM</b></span></a>
+    <p>Tout le divertissement au même endroit.</p>
+    <div class="footer-links"><a href="#accueil">Accueil</a><a href="#catalogues">Catalogues</a><a href="#apropos">À propos</a><a href="mailto:contact@karlstream.example">Contact</a></div>
+    <small>© <span id="year"></span> KARL STREAM. Portail indépendant.</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
